@@ -1,0 +1,10 @@
+account_code,plan,timezone,channel,enabled
+LAB-001,standard,America/Recife,portal,true
+lab-001,STANDARD,America/Recife,portal,TRUE
+LAB-002,basic,UTC,email,false
+LAB-003,basic,UTC,portal,true
+LAB-004,premium,UTC,portal,true
+LAB-004,premium,America/Recife,portal,true
+LAB-005,standard,America/Sao_Paulo,email,true
+LAB-006,premium,nowhere,portal,true
+LAB-007,standard,UTC,email,maybe
